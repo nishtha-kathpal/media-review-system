@@ -1,0 +1,10 @@
+media_id,rating,comment
+1,4.5,Great movie!
+2,5,Absolutely loved it
+3,3.5,Good story
+1,invalid,This row should be skipped
+99999,4,This media ID may not exist
+2,6,Rating outside allowed range
+1,4,"Great story, amazing acting!"
+4,4.5,"Awesome song"
+6,4,"Great sci-fi movie"
